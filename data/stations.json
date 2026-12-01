@@ -1,5 +1,32 @@
 [
   {
+    "cpo": "x-leap24-nl",
+    "name": "Leap24 (NL)",
+    "lat": 52.5274011420459,
+    "lng": 13.662950981552399,
+    "kw": 200,
+    "title": "LEAP24 Charging Station - Oberlandstraße",
+    "address": "Oberlandstraße 54, 15366 Berlin"
+  },
+  {
+    "cpo": "x-leap24-nl",
+    "name": "Leap24 (NL)",
+    "lat": 52.34508924852619,
+    "lng": 9.66921115956768,
+    "kw": 200,
+    "title": "LEAP24 Charging Station - Chemnitzer Straße",
+    "address": "Chemnitzer Straße 1, 30952 Ronnenberg"
+  },
+  {
+    "cpo": "x-leap24-nl",
+    "name": "Leap24 (NL)",
+    "lat": 50.976701636216944,
+    "lng": 11.086844287559984,
+    "kw": 225,
+    "title": "LEAP24 - Über dem Feldgarten",
+    "address": "Über dem Feldgarten, Erfurt"
+  },
+  {
     "cpo": "x-unknown-operator",
     "name": "(Unknown Operator)",
     "lat": 37.415328,
@@ -53971,32 +53998,5 @@
     "kw": 22,
     "title": "Erlenbachweg 10",
     "address": "Erlenbachweg 10, 97980 Bad Mergentheim "
-  },
-  {
-    "cpo": "x-innogy-se-rwe-emobility",
-    "name": "Innogy SE (RWE eMobility)",
-    "lat": 51.62194,
-    "lng": 9.01197,
-    "kw": 22,
-    "title": "Am Bahnhof 1",
-    "address": "Am Bahnhof 1, 34439 Willebadessen"
-  },
-  {
-    "cpo": "allego",
-    "name": "Allego BV",
-    "lat": 51.39956,
-    "lng": 12.19167,
-    "kw": 50,
-    "title": "Bierweg 6",
-    "address": "Bierweg 6, 04435 Schkeuditz"
-  },
-  {
-    "cpo": "x-unbekannt",
-    "name": "Unbekannter Anbieter",
-    "lat": 51.805698,
-    "lng": 8.415843,
-    "kw": 11,
-    "title": "Alter Schützenplatz 17",
-    "address": "Alter Schützenplatz 17, 33397 Rietberg"
   }
 ]
