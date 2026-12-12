@@ -1,5 +1,14 @@
 [
   {
+    "cpo": "x-unknown-operator",
+    "name": "(Unknown Operator)",
+    "lat": 51.282719473078714,
+    "lng": 7.029977998777667,
+    "kw": 22,
+    "title": "Parkplatz Zur Loev 2",
+    "address": "Zur Loev 2, 42489 Wülfrath"
+  },
+  {
     "cpo": "x-leap24-nl",
     "name": "Leap24 (NL)",
     "lat": 52.5274011420459,
@@ -53989,14 +53998,5 @@
     "kw": 22,
     "title": "Eselsdamm. 64",
     "address": "Eselsdamm. 64, 67346 Speyer"
-  },
-  {
-    "cpo": "x-unbekannt",
-    "name": "Unbekannter Anbieter",
-    "lat": 49.493884,
-    "lng": 9.790812,
-    "kw": 22,
-    "title": "Erlenbachweg 10",
-    "address": "Erlenbachweg 10, 97980 Bad Mergentheim "
   }
 ]
