@@ -1,5 +1,14 @@
 [
   {
+    "cpo": "enbw",
+    "name": "EnBW (D)",
+    "lat": 51.00320285861949,
+    "lng": 7.574188415809658,
+    "kw": null,
+    "title": "Am alten Bahnhof",
+    "address": "Am alten Bahnhof, 51645 Gummersbach"
+  },
+  {
     "cpo": "x-unknown-operator",
     "name": "(Unknown Operator)",
     "lat": 51.282719473078714,
@@ -53989,14 +53998,5 @@
     "kw": 11,
     "title": "Kirchpplatz 4",
     "address": "Kirchpplatz 4, 71155 Altdorf"
-  },
-  {
-    "cpo": "x-unbekannt",
-    "name": "Unbekannter Anbieter",
-    "lat": 49.322631,
-    "lng": 8.437909,
-    "kw": 22,
-    "title": "Eselsdamm. 64",
-    "address": "Eselsdamm. 64, 67346 Speyer"
   }
 ]
