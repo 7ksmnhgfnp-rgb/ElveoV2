@@ -1,5 +1,14 @@
 [
   {
+    "cpo": "x-unknown-operator",
+    "name": "(Unknown Operator)",
+    "lat": 54.295134,
+    "lng": 9.501984,
+    "kw": 22,
+    "title": "Ladestation Tischlermeister Michael Storm",
+    "address": "Hohe Straße 15, 24806 Hohn"
+  },
+  {
     "cpo": "enbw",
     "name": "EnBW (D)",
     "lat": 51.00320285861949,
@@ -53989,14 +53998,5 @@
     "kw": 20,
     "title": "Santander-Platz 1",
     "address": "Santander-Platz 1, 41061 Mönchengladbach"
-  },
-  {
-    "cpo": "x-unbekannt",
-    "name": "Unbekannter Anbieter",
-    "lat": 48.627736,
-    "lng": 8.99698,
-    "kw": 11,
-    "title": "Kirchpplatz 4",
-    "address": "Kirchpplatz 4, 71155 Altdorf"
   }
 ]
